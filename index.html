@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lunare Digital | Sites e Sistemas</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f4f6f8;
+      color:#333;
+    }
+
+    /* HERO */
+    .hero{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      padding:60px 8%;
+      background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+      color:#fff;
+    }
+
+    .hero-content{
+      max-width:700px;
+    }
+
+    .empresa{
+      font-size:3.6rem;
+      font-weight:800;
+      margin-bottom:15px;
+      letter-spacing:2px;
+    }
+
+    .slogan{
+      font-size:1.3rem;
+      opacity:0.9;
+      line-height:1.6;
+    }
+
+    section{
+      padding:70px 8%;
+    }
+
+    h2{
+      font-size:2.3rem;
+      margin-bottom:30px;
+      color:#203a43;
+    }
+
+    /* SOBRE */
+    .sobre p{
+      max-width:820px;
+      font-size:1.1rem;
+      line-height:1.7;
+    }
+
+    /* SERVIÇOS */
+    .servicos{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:#fff;
+      border-radius:18px;
+      padding:35px 30px;
+      box-shadow:0 12px 30px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-6px);
+    }
+
+    .card h3{
+      font-size:1.4rem;
+      margin-bottom:10px;
+      color:#2c5364;
+    }
+
+    .preco{
+      font-size:1.7rem;
+      font-weight:bold;
+      color:#ff7a18;
+      margin-bottom:15px;
+    }
+
+    .card ul{
+      list-style:none;
+    }
+
+    .card ul li{
+      margin-bottom:8px;
+    }
+
+    /* FORMULÁRIO */
+    .contato{
+      max-width:600px;
+      background:#fff;
+      padding:40px;
+      border-radius:20px;
+      box-shadow:0 12px 30px rgba(0,0,0,0.1);
+    }
+
+    .contato form{
+      display:flex;
+      flex-direction:column;
+      gap:15px;
+    }
+
+    .contato input,
+    .contato textarea{
+      padding:14px;
+      border-radius:10px;
+      border:1px solid #ccc;
+      font-size:1rem;
+    }
+
+    .contato textarea{
+      resize:none;
+      height:120px;
+    }
+
+    .contato button{
+      padding:14px;
+      border:none;
+      border-radius:25px;
+      background:#203a43;
+      color:#fff;
+      font-size:1.1rem;
+      font-weight:600;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .contato button:hover{
+      background:#2c5364;
+    }
+
+    footer{
+      background:#203a43;
+      color:#fff;
+      text-align:center;
+      padding:35px;
+      margin-top:60px;
+      font-size:1.05rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- TOPO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="empresa">Lunare Digital</h1>
+      <p class="slogan">
+        Sites modernos, sistemas simples e soluções digitais sob medida
+      </p>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre">
+    <h2>Sobre a Lunare Digital</h2>
+    <p>
+      A Lunare Digital desenvolve sites e sistemas simples, organizados e modernos,
+      focados em soluções acessíveis para pessoas e pequenos negócios.
+    </p>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section>
+    <h2>Serviços e Valores</h2>
+
+    <div class="servicos">
+      <div class="card">
+        <h3>Sistema Simples</h3>
+        <p class="preco">R$ 150</p>
+        <ul>
+          <li>Cadastro de dados</li>
+          <li>Listagem e exclusão</li>
+          <li>Interface simples</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Site Institucional</h3>
+        <p class="preco">R$ 800</p>
+        <ul>
+          <li>Layout moderno</li>
+          <li>Responsivo</li>
+          <li>Páginas personalizadas</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Manutenção e Atualização</h3>
+        <p class="preco">A partir de R$ 100</p>
+        <ul>
+          <li>Correção de erros</li>
+          <li>Atualização de conteúdo</li>
+          <li>Melhorias visuais</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section>
+    <h2>Entre em contato</h2>
+
+    <div class="contato">
+      <form action="https://formsubmit.co/davirabelo0312@gmail.com" method="POST">
+        
+        <!-- Configurações -->
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_subject" value="Contato - Lunare Digital">
+
+        <input type="text" name="name" placeholder="Seu nome" required>
+        <input type="email" name="email" placeholder="Seu e-mail" required>
+        <textarea name="message" placeholder="Sua mensagem" required></textarea>
+
+        <button type="submit">Enviar mensagem</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 — <strong>Lunare Digital</strong>
+  </footer>
+
+</body>
+</html>
